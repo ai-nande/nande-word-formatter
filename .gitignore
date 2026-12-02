@@ -17,3 +17,6 @@ insert_js.py
 test_*.py
 test_*.docx
 temp_*.json
+
+# 本地版本留底（不推送）
+历史/

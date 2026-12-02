@@ -7,6 +7,113 @@
     "宋体": "宋体"
   },
   "presets": {
+    "党校公文标准": {
+      "description": "中共盘锦市委党校公文格式（GB/T 9704），不含红头版记",
+      "title": {
+        "font_cn": "方正小标宋简体",
+        "font_en": "SimSun",
+        "size_pt": 22,
+        "bold": false,
+        "alignment": "center",
+        "line_spacing_rule": "fixed",
+        "line_spacing_pt": 30,
+        "space_before": 0,
+        "space_after": 0
+      },
+      "author": {
+        "font_cn": "楷体_GB2312",
+        "font_en": "KaiTi",
+        "size_pt": 17,
+        "bold": false,
+        "alignment": "center",
+        "line_spacing_rule": "fixed",
+        "line_spacing_pt": 30,
+        "space_before": 0,
+        "space_after": 0
+      },
+      "heading1": {
+        "font_cn": "黑体",
+        "font_en": "SimHei",
+        "size_pt": 17,
+        "bold": false,
+        "alignment": "left",
+        "line_spacing_rule": "fixed",
+        "line_spacing_pt": 30,
+        "space_before": 0,
+        "space_after": 0,
+        "number_format": "chinese_dash"
+      },
+      "heading2": {
+        "font_cn": "楷体_GB2312",
+        "font_en": "KaiTi",
+        "size_pt": 17,
+        "bold": false,
+        "alignment": "left",
+        "line_spacing_rule": "fixed",
+        "line_spacing_pt": 30,
+        "space_before": 0,
+        "space_after": 0,
+        "number_format": "paren_chinese"
+      },
+      "heading3": {
+        "font_cn": "仿宋_GB2312",
+        "font_en": "FangSong",
+        "size_pt": 17,
+        "bold": false,
+        "alignment": "left",
+        "line_spacing_rule": "fixed",
+        "line_spacing_pt": 30,
+        "space_before": 0,
+        "space_after": 0,
+        "number_format": "dot_number"
+      },
+      "heading4": {
+        "font_cn": "仿宋_GB2312",
+        "font_en": "FangSong",
+        "size_pt": 17,
+        "bold": false,
+        "alignment": "left",
+        "line_spacing_rule": "fixed",
+        "line_spacing_pt": 30,
+        "space_before": 0,
+        "space_after": 0,
+        "number_format": "paren_number"
+      },
+      "body": {
+        "font_cn": "仿宋_GB2312",
+        "font_en": "FangSong",
+        "size_pt": 17,
+        "bold": false,
+        "alignment": "justify",
+        "line_spacing_rule": "multiple",
+        "line_spacing_multiple": 1.34,
+        "space_before": 0,
+        "space_after": 0,
+        "first_line_indent": 4
+      },
+      "page": {
+        "margin_top": 3.8,
+        "margin_bottom": 3.2,
+        "margin_left": 2.7,
+        "margin_right": 2.7
+      },
+      "page_number": {
+        "position": "right_bottom",
+        "format": "— {n} —",
+        "font_cn": "宋体",
+        "font_en": "SimSun",
+        "size_pt": 14
+      },
+      "numbering": {
+        "style": "standard",
+        "standard": {
+          "level1": "chinese_dash",
+          "level2": "paren_chinese",
+          "level3": "dot_number",
+          "level4": "paren_number"
+        }
+      }
+    },
     "党政公文标准": {
       "description": "",
       "title": {
